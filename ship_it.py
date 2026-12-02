@@ -67,7 +67,7 @@ def main():
     """Requirements 1, 2, 5, 6, 7. (2 and 7 not built yet.)"""
     print()
     print(Style.BRIGHT + "SHIP IT!  - press Enter the moment the light turns green")
-    print("(press Enter to start each round, type q to quit)")
+    print(Press Enter to start each round, type q to quit.")
     print()
 
     best = None
